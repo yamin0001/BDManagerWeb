@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/BDManagerWeb">/Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/BDManagerWeb</file>
+
+  </qresource>
+</RCC>

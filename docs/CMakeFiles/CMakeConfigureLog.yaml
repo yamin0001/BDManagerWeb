@@ -1,0 +1,192 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake:200 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The target system is: Emscripten - 1 - x86
+      The host system is: Darwin - 27.3.0 - arm64
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/CheckCXXSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/FindWrapAtomic.cmake:36 (check_cxx_source_compiles)"
+      - "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qtc/package-manager/maintenance_tool_provider.cmake:340 (find_package)"
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:36 (find_dependency)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake:40 (_qt_internal_find_third_party_dependencies)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Core/Qt6CoreConfig.cmake:44 (include)"
+      - "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qtc/package-manager/maintenance_tool_provider.cmake:333 (find_package)"
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
+      - "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qtc/package-manager/maintenance_tool_provider.cmake:315 (find_package)"
+      - "CMakeLists.txt:7 (find_package)"
+    checks:
+      - "Performing Test HAVE_STDATOMIC"
+    directories:
+      source: "/Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/CMakeScratch/TryCompile-conVCc"
+      binary: "/Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/CMakeScratch/TryCompile-conVCc"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/Users/minagawa/emsdk/upstream/emscripten/emscan-deps"
+      CMAKE_CXX_FLAGS: "-DQT_QML_DEBUG"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/platforms;/Users/minagawa/emsdk/upstream/emscripten/cmake/Modules;/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6;/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules;/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/3rdparty/kwin"
+      QT_ADDITIONAL_PACKAGES_PREFIX_PATH: ""
+      QT_CHAINLOAD_TOOLCHAIN_FILE: ""
+      QT_TOOLCHAIN_INCLUDE_FILE: ""
+      QT_TOOLCHAIN_RELOCATABLE_CMAKE_DIR: "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake"
+      QT_TOOLCHAIN_RELOCATABLE_PREFIX: ""
+    buildResult:
+      variable: "HAVE_STDATOMIC"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/CMakeScratch/TryCompile-conVCc'
+        
+        Run Build Command(s): /Users/minagawa/Qt/Tools/Ninja/ninja -v cmTC_ca123
+        [1/2] /Users/minagawa/emsdk/upstream/emscripten/em++ -DHAVE_STDATOMIC  -DQT_QML_DEBUG -MD -MT CMakeFiles/cmTC_ca123.dir/src.cxx.o -MF CMakeFiles/cmTC_ca123.dir/src.cxx.o.d -o CMakeFiles/cmTC_ca123.dir/src.cxx.o -c /Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/CMakeScratch/TryCompile-conVCc/src.cxx
+        [2/2] : && /Users/minagawa/emsdk/upstream/emscripten/em++ -DQT_QML_DEBUG  CMakeFiles/cmTC_ca123.dir/src.cxx.o -o cmTC_ca123.js   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/CheckCXXSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/FindWrapRt.cmake:23 (check_cxx_source_compiles)"
+      - "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qtc/package-manager/maintenance_tool_provider.cmake:340 (find_package)"
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:36 (find_dependency)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake:40 (_qt_internal_find_third_party_dependencies)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Core/Qt6CoreConfig.cmake:44 (include)"
+      - "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qtc/package-manager/maintenance_tool_provider.cmake:333 (find_package)"
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
+      - "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qtc/package-manager/maintenance_tool_provider.cmake:315 (find_package)"
+      - "CMakeLists.txt:7 (find_package)"
+    checks:
+      - "Performing Test HAVE_GETTIME"
+    directories:
+      source: "/Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/CMakeScratch/TryCompile-yz95mA"
+      binary: "/Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/CMakeScratch/TryCompile-yz95mA"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/Users/minagawa/emsdk/upstream/emscripten/emscan-deps"
+      CMAKE_CXX_FLAGS: "-DQT_QML_DEBUG"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/platforms;/Users/minagawa/emsdk/upstream/emscripten/cmake/Modules;/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6;/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules;/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/3rdparty/kwin"
+      QT_ADDITIONAL_PACKAGES_PREFIX_PATH: ""
+      QT_CHAINLOAD_TOOLCHAIN_FILE: ""
+      QT_TOOLCHAIN_INCLUDE_FILE: ""
+      QT_TOOLCHAIN_RELOCATABLE_CMAKE_DIR: "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake"
+      QT_TOOLCHAIN_RELOCATABLE_PREFIX: ""
+    buildResult:
+      variable: "HAVE_GETTIME"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/CMakeScratch/TryCompile-yz95mA'
+        
+        Run Build Command(s): /Users/minagawa/Qt/Tools/Ninja/ninja -v cmTC_e6f05
+        [1/2] /Users/minagawa/emsdk/upstream/emscripten/em++ -DHAVE_GETTIME  -DQT_QML_DEBUG -MD -MT CMakeFiles/cmTC_e6f05.dir/src.cxx.o -MF CMakeFiles/cmTC_e6f05.dir/src.cxx.o.d -o CMakeFiles/cmTC_e6f05.dir/src.cxx.o -c /Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/CMakeScratch/TryCompile-yz95mA/src.cxx
+        [2/2] : && /Users/minagawa/emsdk/upstream/emscripten/em++ -DQT_QML_DEBUG  CMakeFiles/cmTC_e6f05.dir/src.cxx.o -o cmTC_e6f05.js   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/CheckCXXSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/FindWrapRt.cmake:34 (check_cxx_source_compiles)"
+      - "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qtc/package-manager/maintenance_tool_provider.cmake:340 (find_package)"
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:36 (find_dependency)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake:40 (_qt_internal_find_third_party_dependencies)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Core/Qt6CoreConfig.cmake:44 (include)"
+      - "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qtc/package-manager/maintenance_tool_provider.cmake:333 (find_package)"
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
+      - "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qtc/package-manager/maintenance_tool_provider.cmake:315 (find_package)"
+      - "CMakeLists.txt:7 (find_package)"
+    checks:
+      - "Performing Test HAVE_SHM_OPEN_SHM_UNLINK"
+    directories:
+      source: "/Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/CMakeScratch/TryCompile-8os2jj"
+      binary: "/Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/CMakeScratch/TryCompile-8os2jj"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/Users/minagawa/emsdk/upstream/emscripten/emscan-deps"
+      CMAKE_CXX_FLAGS: "-DQT_QML_DEBUG"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/platforms;/Users/minagawa/emsdk/upstream/emscripten/cmake/Modules;/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6;/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules;/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/3rdparty/kwin"
+      QT_ADDITIONAL_PACKAGES_PREFIX_PATH: ""
+      QT_CHAINLOAD_TOOLCHAIN_FILE: ""
+      QT_TOOLCHAIN_INCLUDE_FILE: ""
+      QT_TOOLCHAIN_RELOCATABLE_CMAKE_DIR: "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake"
+      QT_TOOLCHAIN_RELOCATABLE_PREFIX: ""
+    buildResult:
+      variable: "HAVE_SHM_OPEN_SHM_UNLINK"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/CMakeScratch/TryCompile-8os2jj'
+        
+        Run Build Command(s): /Users/minagawa/Qt/Tools/Ninja/ninja -v cmTC_04d5a
+        [1/2] /Users/minagawa/emsdk/upstream/emscripten/em++ -DHAVE_SHM_OPEN_SHM_UNLINK  -DQT_QML_DEBUG -MD -MT CMakeFiles/cmTC_04d5a.dir/src.cxx.o -MF CMakeFiles/cmTC_04d5a.dir/src.cxx.o.d -o CMakeFiles/cmTC_04d5a.dir/src.cxx.o -c /Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/CMakeScratch/TryCompile-8os2jj/src.cxx
+        [2/2] : && /Users/minagawa/emsdk/upstream/emscripten/em++ -DQT_QML_DEBUG  CMakeFiles/cmTC_04d5a.dir/src.cxx.o -o cmTC_04d5a.js   && :
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/CheckCXXSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules/FindEGL.cmake:128 (check_cxx_source_compiles)"
+      - "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qtc/package-manager/maintenance_tool_provider.cmake:340 (find_package)"
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:36 (find_dependency)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake:41 (_qt_internal_find_third_party_dependencies)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:40 (include)"
+      - "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qtc/package-manager/maintenance_tool_provider.cmake:333 (find_package)"
+      - "/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
+      - "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake:40 (include)"
+      - "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qtc/package-manager/maintenance_tool_provider.cmake:315 (find_package)"
+      - "CMakeLists.txt:7 (find_package)"
+    checks:
+      - "Performing Test HAVE_EGL"
+    directories:
+      source: "/Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/CMakeScratch/TryCompile-EvSxV0"
+      binary: "/Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/CMakeScratch/TryCompile-EvSxV0"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/Users/minagawa/emsdk/upstream/emscripten/emscan-deps"
+      CMAKE_CXX_FLAGS: "-DQT_QML_DEBUG"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/platforms;/Users/minagawa/emsdk/upstream/emscripten/cmake/Modules;/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6;/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules;/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/3rdparty/kwin"
+      QT_ADDITIONAL_PACKAGES_PREFIX_PATH: ""
+      QT_CHAINLOAD_TOOLCHAIN_FILE: ""
+      QT_TOOLCHAIN_INCLUDE_FILE: ""
+      QT_TOOLCHAIN_RELOCATABLE_CMAKE_DIR: "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake"
+      QT_TOOLCHAIN_RELOCATABLE_PREFIX: ""
+    buildResult:
+      variable: "HAVE_EGL"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/CMakeScratch/TryCompile-EvSxV0'
+        
+        Run Build Command(s): /Users/minagawa/Qt/Tools/Ninja/ninja -v cmTC_a37c1
+        [1/2] /Users/minagawa/emsdk/upstream/emscripten/em++ -DHAVE_EGL  -DQT_QML_DEBUG -MD -MT CMakeFiles/cmTC_a37c1.dir/src.cxx.o -MF CMakeFiles/cmTC_a37c1.dir/src.cxx.o.d -o CMakeFiles/cmTC_a37c1.dir/src.cxx.o -c /Users/minagawa/QtProjects/BDManagerWeb/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/CMakeScratch/TryCompile-EvSxV0/src.cxx
+        [2/2] : && /Users/minagawa/emsdk/upstream/emscripten/em++ -DQT_QML_DEBUG  CMakeFiles/cmTC_a37c1.dir/src.cxx.o -o cmTC_a37c1.js   && :
+        
+      exitCode: 0
+...

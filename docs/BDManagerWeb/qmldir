@@ -1,0 +1,7 @@
+module BDManagerWeb
+export 254.254
+typeinfo appBDManagerWeb.qmltypes
+prefer :/qt/qml/BDManagerWeb/
+Main 254.0 Main.qml
+depends QtQuick
+
